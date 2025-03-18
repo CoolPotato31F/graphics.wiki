@@ -1,6 +1,6 @@
-# Circle
+# Circle Class
 
-The `Circle` class is part of the `graphics` package and implements the [`[GraphicsObject](https://chatgpt.com/c/67d9bae0-588c-8012-9148-0d1fe7936341#graphicsobject-class)`](#graphicsobject-class) interface. It represents a drawable circle that can be drawn, moved, and styled with colors and stroke widths.
+The `Circle` class is part of the `graphics` package and implements the [GraphicsObject](https://github.com/CoolPotato31F/Java-Graphics/wiki/GraphicsObject) interface. It represents a drawable circle that can be drawn, moved, and styled with colors and stroke widths.
 
 ## Class Declaration
 ```java
@@ -12,13 +12,13 @@ public class Circle implements GraphicsObject
 Creates a new circle with a given center point and radius.
 
 #### Parameters:
-- `p1` - A [`[Point](https://chatgpt.com/c/67d9bae0-588c-8012-9148-0d1fe7936341#point-class)`](#point-class) object representing the center of the circle.
+- `p1` - A [Point](https://github.com/CoolPotato31F/Java-Graphics/wiki/Point) object representing the center of the circle.
 - `r` - An integer representing the radius of the circle.
 
 ## Methods
 
-### `void draw([GraphWin](https://chatgpt.com/c/67d9bae0-588c-8012-9148-0d1fe7936341#graphwin-class) canvas)`
-Draws the circle on a [`GraphWin`](#graphwin-class) canvas.
+### `void draw(GraphWin canvas)`
+Draws the circle on a [GraphWin](https://github.com/CoolPotato31F/Java-Graphics/wiki/GraphWin) canvas.
 
 #### Parameters:
 - `canvas` - The `GraphWin` object on which the circle will be drawn.
@@ -76,7 +76,7 @@ Moves the circle by a specified amount in the x and y directions.
 
 ---
 
-### `[Point](https://chatgpt.com/c/67d9bae0-588c-8012-9148-0d1fe7936341#point-class) getCenter()`
+### `Point getCenter()`
 Returns the center of the circle as a [`Point`](#point-class) object.
 
 #### Returns:
@@ -93,6 +93,6 @@ Returns the radius of the circle.
 ---
 
 ## Related Classes
-- [`[Point](https://chatgpt.com/c/67d9bae0-588c-8012-9148-0d1fe7936341#point-class)`](#point-class) - Represents a point in 2D space, used to define the circle's center.
-- [`[GraphWin](https://chatgpt.com/c/67d9bae0-588c-8012-9148-0d1fe7936341#graphwin-class)`](#graphwin-class) - A graphical window where the circle can be drawn.
-- [`[GraphicsObject](https://chatgpt.com/c/67d9bae0-588c-8012-9148-0d1fe7936341#graphicsobject-class)`](#graphicsobject-class) - Interface implemented by `Circle` for graphical rendering.
+- [Point](https://github.com/CoolPotato31F/Java-Graphics/wiki/Point) - Represents a point in 2D space, used to define the circle's center.
+- [GraphWin](https://github.com/CoolPotato31F/Java-Graphics/wiki/GraphWin) - A graphical window where the circle can be drawn.
+- [GraphicsObject](https://github.com/CoolPotato31F/Java-Graphics/wiki/GraphicsObject) - Interface implemented by `Circle` for graphical rendering.
