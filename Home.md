@@ -1,8 +1,8 @@
-# GraphWin Library
+# Java Graphics
 
 ## Overview
 
-The `GraphWin` library is a Java Swing-based graphics library designed to simplify the creation of interactive graphical applications. It provides a window where graphical objects like shapes, text, and images can be drawn and manipulated. The library supports mouse and keyboard input, making it suitable for developing simple games, visualizations, and other graphical applications.
+The `Java Graphics` library is a Java Swing-based graphics library designed to simplify the creation of interactive graphical applications. It provides a window where graphical objects like shapes, text, and images can be drawn and manipulated. The library supports mouse and keyboard input, making it suitable for developing simple games, visualizations, and other graphical applications.
 
 ## Features
 
@@ -18,7 +18,7 @@ The `GraphWin` library is a Java Swing-based graphics library designed to simpli
 
 ### Installation
 
-To use the `GraphWin` library, include the `GraphWin.java` file and other relevant `GraphicsObject` files in your Java project.
+To use the `Java Graphics` library, include the `graphics` package in your Java project.
 
 ### Basic Example
 
