@@ -1,4 +1,4 @@
-# GraphicsObject: A Java Graphics Interface
+# GraphicsObject Interface
 
 ## Overview
 The `GraphicsObject` interface defines the fundamental operations for graphical objects in the `graphics` package. It provides methods for rendering, removing, and managing objects within a `GraphWin` canvas or a `Graphics2D` panel. This interface is essential for creating drawable objects that can be dynamically manipulated in a graphical environment.
