@@ -94,10 +94,6 @@ public class Circle implements GraphicsObject {
 ## Integration with `GraphWin`
 This interface is meant to be used in conjunction with the `GraphWin` class for rendering objects dynamically. It allows users to create custom graphical elements that can be added or removed at runtime.
 
-## Version History
-### Version 0.0.1
-- Initial release with `draw`, `undraw`, and `drawPanel` methods.
-
 ## License
 GraphicsObject is released under the MIT License.
 
