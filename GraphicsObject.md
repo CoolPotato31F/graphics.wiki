@@ -101,3 +101,5 @@ This interface is meant to be used in conjunction with the `GraphWin` class for 
 ## License
 GraphicsObject is released under the MIT License.
 
+## See Also
+* [GraphWin](https://github.com/CoolPotato31F/Java-Graphics/wiki/GraphWin)
