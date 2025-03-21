@@ -26,7 +26,7 @@ Moves the point by the specified delta values.
 - `dx` - The change in x-coordinate.
 - `dy` - The change in y-coordinate.
 
-### `void setLocation(double x, double y)`
+### `void moveTo(double x, double y)`
 Sets the location of the point to the specified coordinates.
 
 **Parameters:**
