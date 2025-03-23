@@ -1,4 +1,4 @@
-# Java Graphics
+# Java Graphics Wiki
 
 ## Overview
 
