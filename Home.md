@@ -23,17 +23,34 @@ To use the `Java Graphics` library, include the `graphics` package in your Java 
 ### Basic Example
 
 ```java
-import graphics.*;
+package graphicsTester;
 import java.awt.Color;
+import java.awt.Font;
+import java.util.concurrent.TimeUnit;
 
-public class Example1:
+import graphics.*;
+
+/**
+ * Test1 class demonstrates the functionality of the custom graphics library.
+ * It creates a graphical window and draws various shapes and text,
+ * then animates a polygon by rotating it.
+ */
+public class Test1 {
+
+    /**
+     * Main method executes the graphics test.
+     *
+     * @param args Command-line arguments (not used).
+     * @throws InterruptedException 
+     */
     public static void main(String[] args) throws InterruptedException {
-    	// Create a new graphics window.
+        // Create a new graphics window.
         GraphWin window = new GraphWin("Testing", 500, 500, false);
         // Set the background color to cyan.
         System.out.print("background");
         window.setBackground(Color.CYAN);
         // Update the window to display the background.
+        TimeUnit.SECONDS.sleep(1);
         window.update();
 
         // Draw a point.
@@ -70,6 +87,7 @@ public class Example1:
         Point[] points = {new Point(350, 230), new Point(375, 300), new Point(245, 385)};
         RotatablePolygon poly = new RotatablePolygon(points);
         poly.rotate(40);
+        poly.setWidth(15);
         poly.setFill(Color.MAGENTA);
         poly.draw(window);
         poly.getCenter().draw(window); //draw the center of the polygon.
@@ -101,7 +119,16 @@ public class Example1:
 
         // Update the window to display all drawn objects.
         window.update();
-        window.getMouse();
+
+        // Animation loop: rotate the polygon.
+        while (window.isVisible()) {
+            poly.rotate(100 * window.getDeltaTime());
+            poly.getCenter().draw(window);
+            image.rotate(100 * window.getDeltaTime());
+            window.update();
+        }
+
         // Dispose of the window resources.
         window.dispose();
     }
+}
