@@ -23,7 +23,7 @@ To use the `Java Graphics` library, include the `graphics` package in your Java 
 ### Basic Example
 
 ```java
-package graphicsTester;
+
 import java.awt.Color;
 import java.awt.Font;
 import java.util.concurrent.TimeUnit;
