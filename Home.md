@@ -50,7 +50,6 @@ public class Test1 {
         System.out.print("background");
         window.setBackground(Color.CYAN);
         // Update the window to display the background.
-        TimeUnit.SECONDS.sleep(1);
         window.update();
 
         // Draw a point.
