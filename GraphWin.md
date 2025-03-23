@@ -100,11 +100,17 @@ Retrieves the color at the specified point in the window.
 **Returns:**
 - `Color` - The color at the point, or `null` if no component exists at the point.
 
-### `Point getMouse()`
-Retrieves the current position of the mouse in the window. This method blocks until the mouse is clicked.
+### `boolean getMouse()`
+This method blocks until the mouse is clicked then returns True.
 
 **Returns:**
-- `Point` - The current mouse position.
+- `boolean` - true.
+
+### `Point getCurrentMousePosition()`
+Returns the current position of the mouse as a Point.
+
+**Returns:**
+- `Point` - Current mouse position relative to the window.
 
 ### `int getKey()`
 Waits for a key press and returns the key that was pressed. This method blocks until a key is pressed.
