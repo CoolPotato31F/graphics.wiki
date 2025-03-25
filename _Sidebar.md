@@ -1,0 +1,23 @@
+# Table of Contents
+
+- [**Home**](https://github.com/CoolPotato31F/Java-Graphics/wiki)
+- **Shapes**
+  - [Circle](https://github.com/CoolPotato31F/Java-Graphics/wiki/Circle)
+  - [Line](https://github.com/CoolPotato31F/Java-Graphics/wiki/Line)
+  - [Oval](https://github.com/CoolPotato31F/Java-Graphics/wiki/Oval)
+  - [Point](https://github.com/CoolPotato31F/Java-Graphics/wiki/Point)
+  - [Polygon](https://github.com/CoolPotato31F/Java-Graphics/wiki/Polygon)
+  - [Rectangle](https://github.com/CoolPotato31F/Java-Graphics/wiki/Rectangle)
+  - [RotatablePolygon](https://github.com/CoolPotato31F/Java-Graphics/wiki/RotatablePolygon)
+- **Advanced Shapes**
+  - [Image](https://github.com/CoolPotato31F/Java-Graphics/wiki/Image)
+  - [Text](https://github.com/CoolPotato31F/Java-Graphics/wiki/Text)
+- **Components**
+  - [GraphicsObject](https://github.com/CoolPotato31F/Java-Graphics/wiki/GraphicsObject)
+  - [GraphWin](https://github.com/CoolPotato31F/Java-Graphics/wiki/GraphWin)
+- **Animations**
+  - [Animations](https://github.com/CoolPotato31F/Java-Graphics/wiki/Animations)
+  - [EasingStyle](https://github.com/CoolPotato31F/Java-Graphics/wiki/EasingStyle)
+  - [EasingDirection](https://github.com/CoolPotato31F/Java-Graphics/wiki/EasingDirection)
+- **Instructions**
+  - [Tutorial](https://github.com/CoolPotato31F/Java-Graphics/wiki/Tutorial)
