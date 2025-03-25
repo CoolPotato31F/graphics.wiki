@@ -160,5 +160,9 @@ case BOUNCE:
 ```
 
 ## Visualization  
-Below is an example graph illustrating the easing functions.
-![EasingStyles](https://github.com/user-attachments/assets/ed65cafb-b1c9-48c7-aa68-e58c8c8a09d7)
+Below is an example graph illustrating the easing functions.  
+
+<br>  
+
+<img src="https://github.com/user-attachments/assets/ed65cafb-b1c9-48c7-aa68-e58c8c8a09d7" width="400" height="400">
+
