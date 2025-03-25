@@ -43,6 +43,7 @@
 <details>
   <summary><strong>Instructions</strong></summary>
   
-  - [Tutorial](https://github.com/CoolPotato31F/Java-Graphics/wiki/Tutorial)  
+  - [Installing](https://github.com/CoolPotato31F/Java-Graphics/wiki/Tutorial#java-graphics-package-installation-guide) 
+  - [Updating](https://github.com/CoolPotato31F/Java-Graphics/wiki/Tutorial#java-graphics-package-update-guide)
 
 </details>
