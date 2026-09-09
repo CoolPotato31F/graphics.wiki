@@ -23,6 +23,7 @@
 
 * [GraphicsObject](https://github.com/CoolPotato31F/Java-Graphics/wiki/GraphicsObject)
 * [GraphWin](https://github.com/CoolPotato31F/Java-Graphics/wiki/GraphWin)
+* [Collision](https://github.com/CoolPotato31F/Java-Graphics/wiki/Collision)
 
 ### Rendering
 
