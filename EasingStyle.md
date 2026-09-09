@@ -27,6 +27,10 @@ slows down over its duration, rather than moving at a constant rate.
 Used together with [`EasingDirection`](EasingDirection) to control which end of the
 animation the curve applies to.
 
+## Visual Demo
+
+<img width="700" height="700" alt="Graphics EasingStyle Showcase" src="https://github.com/user-attachments/assets/135057ab-d553-444d-b93c-e464c5c750b4" />
+
 ## Example
 
 ```java
@@ -37,3 +41,4 @@ circle.move(0, 200, 1.0, EasingStyle.ELASTIC, EasingDirection.OUT);
 
 * [Animations](Animations) — overview of the timed `move()` pattern
 * [EasingDirection](EasingDirection) — `IN` / `OUT` / `INOUT`
+* `EasingShowcase.java` — a demo program with a moving square per style (source for the GIF above)
