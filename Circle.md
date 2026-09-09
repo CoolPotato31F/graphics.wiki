@@ -49,4 +49,4 @@ circ.draw(window);
 ## See Also
 
 * [Point](Point) — used as the circle's center
-* [Point.checkCollisionPointXCircle](Point#methods) — check if a point lies inside a circle
+* [Collision](Collision) — general shape-vs-shape collision detection, including `Circle` pairs
