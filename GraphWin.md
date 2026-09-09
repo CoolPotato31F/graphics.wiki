@@ -60,6 +60,7 @@ Same as above, with `Autoflush` defaulting to `true`.
 | `boolean isFullscreen()` | Returns whether the window is currently in borderless fullscreen. |
 | `void setFullscreen(boolean enable)` | Switches between a normal window and borderless fullscreen, restoring the previous windowed bounds when toggled off. |
 | `void toggleFullscreen()` | Flips fullscreen on/off — handy bound to a key like F11. |
+| `void dispose()` | Releases all of the native screen resources used by this GraphWin, its subcomponents, and all of its owned children.|
 
 ### Shaders (post-processing)
 
@@ -119,6 +120,7 @@ while (true) {
 
     window.update();
 }
+window.dispose();
 ```
 
 ## See Also
