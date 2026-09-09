@@ -1,49 +1,44 @@
 # Table of Contents
 
-[**Home**](https://github.com/CoolPotato31F/Java-Graphics/wiki)
+[Home](https://github.com/CoolPotato31F/Java-Graphics/wiki)
 
-<details>
-  <summary><strong>Shapes</strong></summary>
-  
-  - [Circle](https://github.com/CoolPotato31F/Java-Graphics/wiki/Circle)  
-  - [Line](https://github.com/CoolPotato31F/Java-Graphics/wiki/Line)  
-  - [Oval](https://github.com/CoolPotato31F/Java-Graphics/wiki/Oval)  
-  - [Point](https://github.com/CoolPotato31F/Java-Graphics/wiki/Point)  
-  - [Polygon](https://github.com/CoolPotato31F/Java-Graphics/wiki/Polygon)  
-  - [Rectangle](https://github.com/CoolPotato31F/Java-Graphics/wiki/Rectangle)  
-  - [RotatablePolygon](https://github.com/CoolPotato31F/Java-Graphics/wiki/RotatablePolygon)  
+### Shapes
 
-</details>
+* [Point](https://github.com/CoolPotato31F/Java-Graphics/wiki/Point)
+* [Line](https://github.com/CoolPotato31F/Java-Graphics/wiki/Line)
+* [Circle](https://github.com/CoolPotato31F/Java-Graphics/wiki/Circle)
+* [Oval](https://github.com/CoolPotato31F/Java-Graphics/wiki/Oval)
+* [Rectangle](https://github.com/CoolPotato31F/Java-Graphics/wiki/Rectangle)
+* [Polygon](https://github.com/CoolPotato31F/Java-Graphics/wiki/Polygon)
+* [RotatablePolygon](https://github.com/CoolPotato31F/Java-Graphics/wiki/RotatablePolygon)
 
-<details>
-  <summary><strong>Advanced Shapes</strong></summary>
-  
-  - [Image](https://github.com/CoolPotato31F/Java-Graphics/wiki/Image)  
-  - [Text](https://github.com/CoolPotato31F/Java-Graphics/wiki/Text)  
+### Advanced Shapes
 
-</details>
+* [Image](https://github.com/CoolPotato31F/Java-Graphics/wiki/Image)
+* [SkewedImage](https://github.com/CoolPotato31F/Java-Graphics/wiki/SkewedImage)
+* [Text](https://github.com/CoolPotato31F/Java-Graphics/wiki/Text)
+* [PixelCanvas](https://github.com/CoolPotato31F/Java-Graphics/wiki/PixelCanvas)
 
-<details>
-  <summary><strong>Components</strong></summary>
-  
-  - [GraphicsObject](https://github.com/CoolPotato31F/Java-Graphics/wiki/GraphicsObject)  
-  - [GraphWin](https://github.com/CoolPotato31F/Java-Graphics/wiki/GraphWin)  
+### Components
 
-</details>
+* [GraphicsObject](https://github.com/CoolPotato31F/Java-Graphics/wiki/GraphicsObject)
+* [GraphWin](https://github.com/CoolPotato31F/Java-Graphics/wiki/GraphWin)
 
-<details>
-  <summary><strong>Animations</strong></summary>
-  
-  - [Animations](https://github.com/CoolPotato31F/Java-Graphics/wiki/Animations)  
-  - [EasingStyle](https://github.com/CoolPotato31F/Java-Graphics/wiki/EasingStyle)  
-  - [EasingDirection](https://github.com/CoolPotato31F/Java-Graphics/wiki/EasingDirection)  
+### Rendering
 
-</details>
+* [Shader](https://github.com/CoolPotato31F/Java-Graphics/wiki/Shader)
 
-<details>
-  <summary><strong>Instructions</strong></summary>
-  
-  - [Installing](https://github.com/CoolPotato31F/Java-Graphics/wiki/Tutorial#java-graphics-package-installation-guide) 
-  - [Updating](https://github.com/CoolPotato31F/Java-Graphics/wiki/Tutorial#java-graphics-package-update-guide)
+### Animations
 
-</details>
+* [Animations](https://github.com/CoolPotato31F/Java-Graphics/wiki/Animations)
+* [EasingStyle](https://github.com/CoolPotato31F/Java-Graphics/wiki/EasingStyle)
+* [EasingDirection](https://github.com/CoolPotato31F/Java-Graphics/wiki/EasingDirection)
+
+### Input
+
+* [Key](https://github.com/CoolPotato31F/Java-Graphics/wiki/Key)
+
+### Instructions
+
+* [Installing](https://github.com/CoolPotato31F/Java-Graphics/wiki/Tutorial#java-graphics-package-installation-guide)
+* [Updating](https://github.com/CoolPotato31F/Java-Graphics/wiki/Tutorial#java-graphics-package-update-guide)
